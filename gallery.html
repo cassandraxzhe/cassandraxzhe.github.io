@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery · Cassandra He</title>
+  <meta name="description" content="Original drawings and game art by Cassandra He, plus drawings left by visitors.">
+  <meta name="theme-color" content="#545E31">
+  <link rel="canonical" href="https://cassandraxzhe.github.io/gallery.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery · Cassandra He">
+  <meta property="og:description" content="Original drawings and game art by Cassandra He, plus drawings left by visitors.">
+  <meta property="og:url" content="https://cassandraxzhe.github.io/gallery.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cassandra He</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="teaching.html">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap page-intro">
+      <div class="stack">
+        <div class="kicker">The painter bot's wall</div>
+        <h1 class="page-title">Gallery</h1>
+        <p class="lead">Original drawings, and art from the game I'm making. The small taped-up pieces are by visitors, and you can add one at the easel halfway down.</p>
+      </div>
+      <a class="btn" href="#easel">Draw something</a>
+    </section>
+    <section class="band">
+      <div class="wrap section">
+        <div class="wall" id="wall-top" aria-label="Artwork, part one"></div>
+        <noscript><p>The gallery needs JavaScript to show the artwork.</p></noscript>
+        <div class="easel" id="easel">
+          <div class="canvas-wrap"><div class="canvas-frame"><canvas id="sketch" width="640" height="640" aria-label="Drawing canvas. Draw with a mouse, finger or stylus."></canvas></div></div>
+          <form class="controls" id="easel-form" data-endpoint="">
+            <div class="kicker small">Your turn</div>
+            <h2>Leave a drawing on the wall.</h2>
+            <p style="color:var(--ink-soft)">Anything goes: a robot, your cat, a doodle. I look at every drawing before it goes up, and approved ones may appear here for any visitor to see.</p>
+            <div class="swatches" role="group" aria-label="Colour"><button type="button" data-color="#2F381C" aria-label="Ink" aria-pressed="true" style="background:#2F381C"></button><button type="button" data-color="#545E31" aria-label="Moss" aria-pressed="false" style="background:#545E31"></button><button type="button" data-color="#909A70" aria-label="Sage" aria-pressed="false" style="background:#909A70"></button><button type="button" data-color="#B4531A" aria-label="Rust" aria-pressed="false" style="background:#B4531A"></button><button type="button" data-color="#D9A441" aria-label="Honey" aria-pressed="false" style="background:#D9A441"></button><button type="button" data-color="#4F6F8F" aria-label="Slate blue" aria-pressed="false" style="background:#4F6F8F"></button></div>
+            <div class="field"><label for="guest-name">Name or initials (optional)</label><input id="guest-name" name="name" maxlength="24" autocomplete="off"></div>
+            <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+            <div class="links">
+              <button type="submit" class="btn" id="send">Send for review</button>
+              <button type="button" class="btn ghost" id="clear">Clear</button>
+            </div>
+            <div class="status" id="easel-status" role="status" aria-live="polite">Pick a colour and draw in the frame.</div>
+          </form>
+        </div>
+        <div class="wall" id="wall-bottom" aria-label="Artwork, part two"></div>
+      </div>
+    </section>
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+      <div class="lb-inner">
+        <div class="lb-art"><div class="mat" id="lb-art"></div></div>
+        <div class="lb-info">
+          <div class="lb-top">
+            <div class="kicker small" id="lb-count"></div>
+            <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
+          <h2 id="lb-title"></h2>
+          <div class="meta" id="lb-meta"></div>
+          <p id="lb-note"></p>
+          <div class="links">
+            <button type="button" class="btn ghost small" id="lb-prev"><span aria-hidden="true">←</span> Previous</button>
+            <button type="button" class="btn ghost small" id="lb-next">Next <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="lb-hint">Arrow keys move between pieces; Esc closes.</div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="hello">Say hello</div>
+      <nav aria-label="Contact">
+        <a href="mailto:">Email</a>
+        <a href="https://github.com/cassandraxzhe">GitHub</a>
+        <a href="https://www.linkedin.com/in/cassandra-he-373102232/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

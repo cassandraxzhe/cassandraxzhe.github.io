@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Cassandra He</title>
+  <meta name="description" content="Robotics, machine learning and game projects by Cassandra He.">
+  <meta name="theme-color" content="#545E31">
+  <link rel="canonical" href="https://cassandraxzhe.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects · Cassandra He">
+  <meta property="og:description" content="Robotics, machine learning and game projects by Cassandra He.">
+  <meta property="og:url" content="https://cassandraxzhe.github.io/projects.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/projects.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cassandra He</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="teaching.html">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap page-intro">
+      <div class="stack">
+        <div class="kicker">The contest rover's garage</div>
+        <h1 class="page-title">Projects</h1>
+        <p class="lead">What I'm building now, including a research project, an app and the game I'm making with a friend, plus things I've built for competitions and classes.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap section proj-stack">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <span class="label" aria-hidden="true">Show</span>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+          <button type="button" data-filter="games" aria-pressed="false">Games</button>
+          <button type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+        </div>
+        <div class="sub-head" data-group="now"><div class="kicker small">On the workbench</div><h2>In progress</h2></div>
+        <article class="feature" data-kinds="games">
+          <div class="text">
+            <div class="chips" style="align-items:center"><span class="badge">In development</span><span class="meta">Made with a friend · No public build yet</span></div>
+            <h3>Untitled cozy witch game</h3>
+            <p style="font-size:18px">A witch who's just left a big tech job takes odd jobs around a seaside town: deliveries, cooking, cleaning, mending, and getting to know the neighbours along the way.</p>
+            <p style="color:var(--ink-soft)">I set up the game's scene structure and dialogue system in Godot with C#, and I'm writing character cutscenes and building the minigames.</p>
+            <div class="chips"><span class="chip">Godot</span><span class="chip">C#</span><span class="chip">Game design</span><span class="chip">Narrative</span></div>
+          </div>
+          <div class="pics">
+            <div class="placeholder">Game art coming soon</div>
+            <div class="placeholder">Character art</div>
+            <div class="placeholder">Town or minigame</div>
+          </div>
+        </article>
+        <div class="row-cards" data-group="now">
+          <article class="card" data-kinds="ml robotics">
+            <div class="placeholder" role="img" aria-label="Picture coming soon">Picture coming soon</div>
+            <div class="card-body">
+              <div class="chips" style="align-items:center"><span class="badge">In progress</span><span class="meta">Independent research · began in Modeling Multimodal AI, MIT</span></div>
+              <h3>TouchForward</h3>
+              <p>Predicting where a hand will press, as a full tactile pressure map, from egocentric video and 3D hand pose captured before contact. It started as a class project with three teammates; I’ve picked it back up as my own research and am rebuilding its diffusion model from scratch.</p>
+              <div class="chips"><span class="chip">PyTorch</span><span class="chip">Diffusion models</span><span class="chip">Contrastive learning</span><span class="chip">Egocentric vision</span></div>
+              
+            </div>
+          </article>
+          <article class="card" data-kinds="ml">
+            <div class="placeholder" role="img" aria-label="Picture coming soon">Picture coming soon</div>
+            <div class="card-body">
+              <div class="chips" style="align-items:center"><span class="badge">In progress</span><span class="meta">Personal project</span></div>
+              <h3>FitCheck</h3>
+              <p>A closet app to cut clothing waste. Photograph your wardrobe to plan outfits, then check what you already own before buying something new. A mobile-first web app that tags each item automatically.</p>
+              <div class="chips"><span class="chip">React</span><span class="chip">FastAPI</span><span class="chip">Python</span><span class="chip">Computer vision</span></div>
+              
+            </div>
+          </article>
+        </div>
+        <div class="sub-head" data-group="earlier"><div class="kicker small">Finished, or at least done</div><h2>Earlier projects</h2></div>
+        <div class="grid-cards" data-group="earlier">
+          <article class="card" data-kinds="robotics">
+            <img class="card-img contain" src="assets/img/projects/maslab-team.png" alt="Team Silly Billies logo, a goat over the number 11" loading="lazy">
+            <div class="card-body">
+              <div class="meta">MASLAB 2024 · MIT</div>
+              <h3>Autonomous competition robot</h3>
+              <p>Built an autonomous robot in four weeks for MIT’s Mobile Autonomous Systems Lab competition. Our team won Best Autonomous Design.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">C/C++</span><span class="chip">OpenCV</span><span class="chip">ROS 2</span><span class="chip">Arduino</span></div>
+              <div class="links"><a class="btn ghost small" href="https://maslab.mit.edu/2024/wiki/team11">Team page</a></div>
+            </div>
+          </article>
+          <article class="card" data-kinds="robotics">
+            <div class="placeholder" role="img" aria-label="Picture coming soon">Picture coming soon</div>
+            <div class="card-body">
+              <div class="meta">Robotic Manipulation · MIT</div>
+              <h3>Dual-arm ping pong</h3>
+              <p>Two simulated KUKA iiwa arms that predict a ping pong ball’s path and hit it back, built in Drake with inverse kinematics, motion planning and contact dynamics.</p>
+              <div class="chips"><span class="chip">Drake</span><span class="chip">Python</span><span class="chip">Motion planning</span></div>
+              
+            </div>
+          </article>
+          <article class="card" data-kinds="ml">
+            <img class="card-img" src="assets/img/projects/tomato-results.png" alt="Tomato plant with each fruit and leaf outlined and labelled ripe, unripe, healthy or diseased" loading="lazy">
+            <div class="card-body">
+              <div class="meta">Feb – May 2024 · Computer vision course, MIT</div>
+              <h3>Tomato plant health tracker</h3>
+              <p>Trained a Mask R-CNN model with a project partner to find tomatoes and leaves in photos and judge ripeness and plant health.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">Mask R-CNN</span></div>
+              <div class="links"><a class="btn ghost small" href="https://drive.google.com/file/d/1SYkcbuT57TkDmBojdnsnjyIUCTYDMFDj/view">Report</a><a class="btn ghost small" href="https://drive.google.com/file/d/1v29bsoLjG5-P2zQ0JBc7VUn5emWQFYKd/view">Slides</a></div>
+            </div>
+          </article>
+          <article class="card" data-kinds="ml">
+            <img class="card-img contain" src="assets/img/projects/dataflow-fitness.png" alt="Chart comparing fitness of a genetic algorithm against a naive search" loading="lazy">
+            <div class="card-body">
+              <div class="meta">Hardware for machine learning · MIT</div>
+              <h3>Accelerator dataflow search</h3>
+              <p>Used a genetic algorithm to search dataflow configurations for a hardware accelerator, and compared it against a naive search.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">Genetic algorithms</span><span class="chip">Accelerators</span></div>
+              <div class="links"><a class="btn ghost small" href="https://drive.google.com/file/d/1jeC9jgTr8-pkgFZ4m_AWC-63scFmNwmR/view">Write-up</a><a class="btn ghost small" href="https://github.com/cassandraxzhe/dataflow-optimization">Code</a></div>
+            </div>
+          </article>
+          <article class="card" data-kinds="ml">
+            <div class="placeholder" role="img" aria-label="Picture coming soon">Picture coming soon</div>
+            <div class="card-body">
+              <div class="meta">Jul 2025 · Natural language processing</div>
+              <h3>Symptom extractor</h3>
+              <p>Fine-tuned BioBERT to pull symptoms out of everyday patient descriptions, and to tell the ones a patient has from the ones they deny or used to have (“I have a fever but no cough”). Runs in a small Gradio app.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span><span class="chip">BioBERT</span><span class="chip">Gradio</span></div>
+              <div class="links"><a class="btn ghost small" href="https://github.com/cassandraxzhe/o-health-assessment">Code</a></div>
+            </div>
+          </article>
+          <article class="card" data-kinds="robotics ml">
+            <div class="placeholder" role="img" aria-label="Picture coming soon">Picture coming soon</div>
+            <div class="card-body">
+              <div class="meta">Robotic Manipulation · MIT</div>
+              <h3>Diffusion policy tutorial</h3>
+              <p>Wrote a hands-on notebook that teaches diffusion policies, for future students of MIT’s Robotic Manipulation course.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">Diffusion models</span><span class="chip">Teaching</span></div>
+              
+            </div>
+          </article>
+        </div>
+        <p class="status" id="filter-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="hello">Say hello</div>
+      <nav aria-label="Contact">
+        <a href="mailto:">Email</a>
+        <a href="https://github.com/cassandraxzhe">GitHub</a>
+        <a href="https://www.linkedin.com/in/cassandra-he-373102232/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
