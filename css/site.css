@@ -220,6 +220,7 @@ p { margin: 0; }
 .feature .pics > * { border-radius: 16px; aspect-ratio: 4 / 3; }
 .feature .pics > :first-child { grid-column: span 2; aspect-ratio: 16 / 9; }
 .feature .pics img { width: 100%; height: 100%; object-fit: cover; }
+.feature .pics .sprite-strip { grid-column: span 2; aspect-ratio: 1234 / 482; object-fit: contain; background: #fff; border: 2px solid var(--leaf); }
 .row-cards { display: flex; flex-wrap: wrap; gap: 24px; }
 .row-cards > .card { flex: 1 1 380px; min-width: 0; }
 .row-cards .card .placeholder { aspect-ratio: 16 / 9; }
