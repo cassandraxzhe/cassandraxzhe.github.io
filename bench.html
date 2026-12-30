@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bench · Cassandra He</title>
+  <meta name="description" content="Bench: a phone-first lab inventory app built on Azure for a small biotech team, by Cassandra He.">
+  <meta name="theme-color" content="#545E31">
+  <link rel="canonical" href="https://cassandraxzhe.github.io/bench.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bench · Cassandra He">
+  <meta property="og:description" content="Bench: a phone-first lab inventory app built on Azure for a small biotech team, by Cassandra He.">
+  <meta property="og:url" content="https://cassandraxzhe.github.io/bench.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cassandra He</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="teaching.html">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="case">
+      <header class="wrap case-hero">
+        <a class="back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+        <div class="kicker">Built for a biotech startup</div>
+        <h1 class="page-title">Bench</h1>
+        <div class="chips" style="align-items:center"><span class="badge">In progress</span><span class="meta">Lab inventory for a small biotech team</span></div>
+        <p class="lead">Log what you take in a few taps, receive orders, and see what’s running low or about to expire.</p>
+      </header>
+      <div class="wrap"><figure class="fig hero-fig"><img src="assets/img/projects/bench-card.png" alt="The Bench app icon: three brass bars of decreasing length on a midnight blue tile" style="background:#0E1A33;object-fit:contain"><figcaption>Bench’s icon, in its Midnight and Brass palette.</figcaption></figure></div>
+      <div class="wrap case-body">
+        <div class="prose">
+          <section aria-labelledby="story"><div class="kicker small">How it started</div><h2 id="story">The story</h2>
+<p>Bench started with a small biotech startup whose off-the-shelf inventory service wasn’t a good fit for how their lab actually works. Their order history lived in a spreadsheet, and logging what you took from the shelf was more effort than anyone wanted mid-experiment. So I’m designing, building and maintaining a replacement made for their lab.</p>
+<p>The team works in Microsoft tools, so Bench runs on Azure and people sign in with their work accounts. It’s built for phones first: people log stock from their own phone, right at the bench, instead of walking to a shared computer.</p>
+<p>I started with a high-level design doc covering the data model, the API, the front end and hosting before writing any code. The look came next: a clean, almost clinical blue with brass accents, with readability and accessibility as the top priorities, in light and dark versions.</p>
+          </section>
+          <section aria-labelledby="work"><div class="kicker small">What I've built</div><h2 id="work">Work so far</h2>
+<ul class="steps"><li>Take: log what you used in a few taps, with recent items, presets for sets of things that get used together, and in-date stock used up before expired stock.</li><li>Adding stock and receiving orders, with an order request flow and a prompt to request more when you take the last of something.</li><li>Optional lots and expiry dates, with counts per batch, lot changes and write-offs.</li><li>An inventory view with each item’s full history, and undo for mistakes.</li><li>Admin screens for count corrections, a filterable change log, item editing, retiring items and CSV export.</li><li>An import script that checks the lab’s existing spreadsheet and loads it, plus sample data for development.</li><li>Installable on a phone like an app, with a light theme and an opt-in dark theme.</li><li>Underneath: a React and TypeScript front end, an Azure Functions API and a SQL database, with sign-in and roles through Azure, consistent error codes, automated tests, and a runbook for running, migrating and restoring it.</li></ul>
+          </section>
+          <section aria-labelledby="vision"><div class="kicker small">Where it's going</div><h2 id="vision">The vision</h2>
+<ul class="steps"><li>Launch: deploy to the team’s own Azure account, import their order history, and get it into the hands of the people who’ll use it every day.</li><li>Shape it around real use: watch how the lab uses it and smooth out anything that slows people down.</li><li>Keep it light: a small monthly hosting bill and little upkeep, so the tool stays out of the way of the science.</li></ul>
+          </section>
+<p class="note">Bench is a private tool for one team, so the code isn’t public.</p>
+        </div>
+        <aside class="facts" aria-label="At a glance"><h2>At a glance</h2><dl><div><dt>Status</dt><dd>In progress</dd></div><div><dt>For</dt><dd>A small biotech startup</dd></div><div><dt>My role</dt><dd>Design, build and ongoing maintenance</dd></div><div><dt>Built with</dt><dd>React, TypeScript, Azure Functions, SQL Server</dd></div><div><dt>Hosting</dt><dd>Azure Static Web Apps</dd></div><div><dt>Platform</dt><dd>Installable phone-first web app</dd></div></dl></aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="hello">Say hello</div>
+      <nav aria-label="Contact">
+        <a href="mailto:">Email</a>
+        <a href="https://github.com/cassandraxzhe">GitHub</a>
+        <a href="https://www.linkedin.com/in/cassandra-he-373102232/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
