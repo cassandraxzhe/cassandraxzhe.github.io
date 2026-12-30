@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untitled cozy witch game · Cassandra He</title>
+  <meta name="description" content="A cozy game about a witch doing odd jobs in a seaside town, in development by Cassandra He and a friend.">
+  <meta name="theme-color" content="#545E31">
+  <link rel="canonical" href="https://cassandraxzhe.github.io/game.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Untitled cozy witch game · Cassandra He">
+  <meta property="og:description" content="A cozy game about a witch doing odd jobs in a seaside town, in development by Cassandra He and a friend.">
+  <meta property="og:url" content="https://cassandraxzhe.github.io/game.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cassandra He</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="teaching.html">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="case">
+      <header class="wrap case-hero">
+        <a class="back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+        <div class="kicker">Behind the card</div>
+        <h1 class="page-title">Untitled cozy witch game</h1>
+        <div class="chips" style="align-items:center"><span class="badge">In development</span><span class="meta">Made with a friend · No public build yet</span></div>
+        <p class="lead">A cozy game about a witch who has just lost her big tech job, and the seaside town that gives her a second start, one odd job at a time.</p>
+      </header>
+      <div class="wrap"><figure class="fig hero-fig"><img src="assets/img/art/erebus-flying-web.jpg" alt="Erebus, a winged character with dark feathers and gold eyes, flying toward the viewer"><figcaption>Erebus, one of the game’s characters.</figcaption></figure></div>
+      <div class="wrap case-body">
+        <div class="prose">
+          <section aria-labelledby="story"><div class="kicker small">How it started</div><h2 id="story">The story</h2>
+<p>My friend and I are both artists and designers, and this is our first game. Before we settled on an idea we tried a few directions, from a co-op puzzle game built around a single mechanic to party games for friend groups. The one that stuck was <em>Kiki’s Delivery Service</em> meets <em>Dispatch</em>.</p>
+<p>You play a witch who has just been let go from a big tech job. With a broomstick and an empty calendar, you take odd jobs around a cozy coastal town: flying deliveries, cooking, cleaning, mending, fishing, foraging and handiwork. Every job is a small minigame, and every neighbour has a story that opens up as you get to know them.</p>
+<p>One belief shapes a lot of our choices: the best games can be won either with good strategy or with good execution, so every kind of player gets to shine. Planning your day should reward the planners, and the minigames should reward quick hands.</p>
+          </section>
+          <section aria-labelledby="work"><div class="kicker small">What I've built</div><h2 id="work">Work so far</h2>
+<ul class="steps"><li>Set up the game’s foundations in Godot with C#: the overall scene structure and the dialogue system that drives conversations and cutscenes.</li><li>Built the opening, where you create your character on a company ID card: pick your pronouns, build a layered avatar whose skin, eye and hair colours are tinted in code, then hit Print ID for a laminated shine just before HR delivers the news.</li><li>Building Sweep, the cleaning minigame.</li><li>Writing character cutscenes, and mapping how each neighbour’s story unfolds and depends on the others.</li><li>Drawing character art, including the sprites below and the player’s hairstyles.</li><li>Wrote the project’s coding guide, based on the principles of MIT’s software construction course, with an automated checker so we can both review code against it.</li></ul>
+<p>My friend built the flying minigame and the system that launches every minigame, and creates much of the art.</p>
+<div class="figs"><figure class="fig wide white"><img src="assets/img/art/yan-sprites-web.png" alt="Four expression sprites of Yan, a character with flame-like orange hair in a leather apron: resting a hammer on one shoulder, thinking, looking down, and hands on hips" loading="lazy"><figcaption>Expression sprites for Yan.</figcaption></figure></div>
+          </section>
+          <section aria-labelledby="vision"><div class="kicker small">Where it's going</div><h2 id="vision">The vision</h2>
+<ul class="steps"><li>A full day loop: choose which jobs to take, fly your routes around town, and head home as day turns to night.</li><li>Skills that grow with practice: cooking, cleaning, handiwork, foraging, fishing, mending and flying.</li><li>More minigames, with rhythm cooking and handiwork puzzles up next.</li><li>Relationships with the neighbours that grow over time, each with their own story.</li><li>A home to decorate, and an ending you choose: take a job offer in another town, or stay and keep going for as long as you like.</li><li>And, eventually, a name.</li></ul>
+          </section>
+<p class="note">There’s no public build yet. <a href="mailto:">Say hello</a> if you’d like to hear when there is.</p>
+        </div>
+        <aside class="facts" aria-label="At a glance"><figure class="fig aside-fig"><img src="assets/img/art/juniper-web.jpg" alt="Juniper, a character with shoulder-length auburn hair and a dark vest, looking back over one shoulder while swinging a blurred mechanical claw" loading="lazy"><figcaption>Juniper.</figcaption></figure><h2>At a glance</h2><dl><div><dt>Status</dt><dd>In development</dd></div><div><dt>Team</dt><dd>Me and a friend</dd></div><div><dt>My role</dt><dd>Engine setup, systems, dialogue, minigames, writing and art</dd></div><div><dt>Built with</dt><dd>Godot, C#</dd></div><div><dt>Public build</dt><dd>Not yet</dd></div></dl></aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="hello">Say hello</div>
+      <nav aria-label="Contact">
+        <a href="mailto:">Email</a>
+        <a href="https://github.com/cassandraxzhe">GitHub</a>
+        <a href="https://www.linkedin.com/in/cassandra-he-373102232/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

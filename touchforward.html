@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TouchForward · Cassandra He</title>
+  <meta name="description" content="TouchForward: predicting full-hand touch from egocentric video and hand pose. Independent research by Cassandra He.">
+  <meta name="theme-color" content="#545E31">
+  <link rel="canonical" href="https://cassandraxzhe.github.io/touchforward.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TouchForward · Cassandra He">
+  <meta property="og:description" content="TouchForward: predicting full-hand touch from egocentric video and hand pose. Independent research by Cassandra He.">
+  <meta property="og:url" content="https://cassandraxzhe.github.io/touchforward.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Cassandra He</a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="teaching.html">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="case">
+      <header class="wrap case-hero">
+        <a class="back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+        <div class="kicker">Research</div>
+        <h1 class="page-title">TouchForward</h1>
+        <div class="chips" style="align-items:center"><span class="badge">In progress</span><span class="meta">Independent research · began in Modeling Multimodal AI, MIT</span></div>
+        <p class="lead">Can a model tell how a hand is about to touch something, just from watching it move?</p>
+      </header>
+      <div class="wrap"><figure class="fig hero-fig"><img src="assets/img/projects/touchforward-card.png" alt="Plot of the hand-shaped grid of tactile sensors from the dataset, with each sensor coloured from dark blue at the fingertips to dark red at the base of the palm" style="background:#E5ECF6;object-fit:contain"><figcaption>The full-hand tactile sensor layout I predict onto, coloured by row.</figcaption></figure></div>
+      <div class="wrap case-body">
+        <div class="prose">
+          <section aria-labelledby="story"><div class="kicker small">How it started</div><h2 id="story">The story</h2>
+<p>Touch is one of the hardest senses to give a robot. Tactile sensors are costly and fragile, and covering a whole hand with them is harder still, while cameras are cheap and everywhere. TouchForward asks how much of touch can be predicted from vision: given egocentric video and the 3D pose of a hand as it reaches for something, predict the pressure that hand will make across every part of it.</p>
+<p>It began as a final project in MIT’s Modeling Multimodal AI course, with three teammates, built on the OpenTouch dataset. After the course I picked it back up as my own research.</p>
+          </section>
+          <section aria-labelledby="work"><div class="kicker small">What I've built</div><h2 id="work">Work so far</h2>
+<h3>In the course</h3>
+<p>I worked on the encoders and how they were trained: classification baselines, fusing video with hand pose, and contrastive pretraining to align the two.</p>
+<ul class="steps"><li>On 28-way grip classification, video alone reached 31.9% accuracy, about 9 times chance. Hand pose alone reached 21.7%.</li><li>Naively combining the two made things worse. A gated fusion matched the video-only ceiling, and its gains were concentrated in fine grips: tip pinches improved by 8 points.</li><li>The lesson that stuck: averages hide where multimodal fusion actually helps, so look class by class.</li></ul>
+<h3>Since the course</h3>
+<ul class="steps"><li>Rebuilt the generative model from scratch on open-source components, so the project stands on its own.</li><li>Set up a fair comparison against a retrieval baseline, which finds the most similar example in the training data and borrows its pressure map. The diffusion model didn’t beat it by a significant margin, which told me the setup needed rethinking, not more tuning.</li><li>Now redesigning the evaluation: a split that keeps near-duplicates from leaking between training and test, retrieval as the reference every model has to beat, and proper scoring for probabilistic forecasts.</li></ul>
+          </section>
+          <section aria-labelledby="vision"><div class="kicker small">Where it's going</div><h2 id="vision">The vision</h2>
+<ul class="steps"><li>Dense tactile forecasting: predicting how pressure unfolds across the hand through a whole grasp, not just at its peak moment.</li><li>A conference paper. I’m letting the experiments decide what the paper claims, rather than starting from a claim.</li><li>Longer term, robots that anticipate contact from what they see, so a hand without a full tactile skin can still plan a gentle, stable grasp. It’s part of a wider interest of mine: how far smarter learning can stand in for expensive sensing, to make capable robots more accessible.</li></ul>
+          </section>
+
+        </div>
+        <aside class="facts" aria-label="At a glance"><h2>At a glance</h2><dl><div><dt>Status</dt><dd>In progress, independent</dd></div><div><dt>Began as</dt><dd>Final project for MIT 6.S985, Modeling Multimodal AI</dd></div><div><dt>Data</dt><dd>OpenTouch</dd></div><div><dt>Built with</dt><dd>PyTorch, Hugging Face Diffusers</dd></div><div><dt>Methods</dt><dd>Diffusion models, contrastive learning, multimodal fusion</dd></div><div><dt>Goal</dt><dd>A conference paper</dd></div></dl></aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="hello">Say hello</div>
+      <nav aria-label="Contact">
+        <a href="mailto:">Email</a>
+        <a href="https://github.com/cassandraxzhe">GitHub</a>
+        <a href="https://www.linkedin.com/in/cassandra-he-373102232/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
